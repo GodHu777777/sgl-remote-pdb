@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1182" height="406" viewBox="0 0 1182 406" role="img" aria-labelledby="title desc">
+  <title id="title">SGL Remote PDB · CPU demo</title>
+  <desc id="desc">A single tmux pane pauses in run_demo. The top row shows the compact command reference. The user inspects req and new_accept_len.</desc>
+  <rect width="1182" height="406" rx="14" fill="#111925"/>
+  <path d="M14 0H1168Q1182 0 1182 14V47H0V14Q0 0 14 0" fill="#202d40"/>
+  <rect x="10" y="163" width="1162" height="28" rx="5" fill="#263448"/>
+  <rect x="10" y="163" width="3" height="28" fill="#ffda88"/>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="16" xml:space="preserve">
+    <text x="21.0" y="30" fill="#ffda88" font-weight="bold"> sgl-pdb-55369  </text>
+    <text x="184.2" y="30" fill="#a1adbe">0:telnet*              </text>
+    <text x="418.8" y="30" fill="#63e0cd" font-weight="bold">ws</text>
+    <text x="439.2" y="30" fill="#dbe6f7"> 栈  </text>
+    <text x="490.2" y="30" fill="#63e0cd" font-weight="bold">u/d</text>
+    <text x="520.8" y="30" fill="#dbe6f7"> 切帧  </text>
+    <text x="592.2" y="30" fill="#63e0cd" font-weight="bold">p list(locals())</text>
+    <text x="755.4" y="30" fill="#dbe6f7"> 变量名  </text>
+    <text x="847.2" y="30" fill="#63e0cd" font-weight="bold">pp locals()</text>
+    <text x="959.4" y="30" fill="#dbe6f7"> 全部值  </text>
+    <text x="1051.2" y="30" fill="#63e0cd" font-weight="bold">ts x</text>
+    <text x="1092.0" y="30" fill="#dbe6f7"> 张量</text>
+    <text x="21.0" y="74" fill="#ffda88" font-weight="bold">▶ </text>
+    <text x="41.4" y="74" fill="#8bc9ff" font-weight="bold">/workspace/sgl-remote-pdb/sgl_remote_pdb/cli.py:24</text>
+    <text x="571.8" y="74" fill="#63e0cd">run_demo()</text>
+    <text x="21.0" y="102" fill="#8596ae">     21 │ </text>
+    <text x="163.8" y="102" fill="#fc92a4">debugger</text>
+    <text x="255.6" y="102" fill="#64cfca">=</text>
+    <text x="276.0" y="102" fill="#fc92a4">decode_debugger</text>
+    <text x="429.0" y="102" fill="#c9d5e5">(</text>
+    <text x="439.2" y="102" fill="#fc92a4">req</text>
+    <text x="469.8" y="102" fill="#c9d5e5">[</text>
+    <text x="480.0" y="102" fill="#99d693">"rid"</text>
+    <text x="531.0" y="102" fill="#c9d5e5">], </text>
+    <text x="561.6" y="102" fill="#fc92a4">tp_rank</text>
+    <text x="633.0" y="102" fill="#64cfca">=</text>
+    <text x="643.2" y="102" fill="#f7ac77">0</text>
+    <text x="653.4" y="102" fill="#c9d5e5">, </text>
+    <text x="673.8" y="102" fill="#fc92a4">health_check</text>
+    <text x="796.2" y="102" fill="#64cfca">=</text>
+    <text x="806.4" y="102" fill="#ead294">False</text>
+    <text x="857.4" y="102" fill="#c9d5e5">)</text>
+    <text x="21.0" y="129" fill="#8596ae">     22 │ </text>
+    <text x="163.8" y="129" fill="#d6e1ef">if</text>
+    <text x="194.4" y="129" fill="#fc92a4">debugger</text>
+    <text x="286.2" y="129" fill="#64cfca">is</text>
+    <text x="316.8" y="129" fill="#64cfca">not</text>
+    <text x="357.6" y="129" fill="#ead294">None</text>
+    <text x="398.4" y="129" fill="#c9d5e5">:</text>
+    <text x="21.0" y="156" fill="#8596ae">     23 │ </text>
+    <text x="204.6" y="156" fill="#fc92a4">debugger</text>
+    <text x="286.2" y="156" fill="#64cfca">.</text>
+    <text x="296.4" y="156" fill="#fc92a4">set_trace</text>
+    <text x="388.2" y="156" fill="#c9d5e5">()</text>
+    <text x="21.0" y="183" fill="#ffda88" font-weight="bold">▶    24 │ </text>
+    <text x="163.8" y="183" fill="#fc92a4">total</text>
+    <text x="225.0" y="183" fill="#64cfca">=</text>
+    <text x="245.4" y="183" fill="#ead294">len</text>
+    <text x="276.0" y="183" fill="#c9d5e5">(</text>
+    <text x="286.2" y="183" fill="#fc92a4">req</text>
+    <text x="316.8" y="183" fill="#c9d5e5">[</text>
+    <text x="327.0" y="183" fill="#99d693">"tokens"</text>
+    <text x="408.6" y="183" fill="#c9d5e5">]) </text>
+    <text x="439.2" y="183" fill="#64cfca">+</text>
+    <text x="459.6" y="183" fill="#fc92a4">new_accept_len</text>
+    <text x="21.0" y="210" fill="#8596ae">     25 │ </text>
+    <text x="163.8" y="210" fill="#ead294">print</text>
+    <text x="214.8" y="210" fill="#c9d5e5">(</text>
+    <text x="225.0" y="210" fill="#99d693">f"Demo complete: {</text>
+    <text x="408.6" y="210" fill="#fc92a4">total</text>
+    <text x="459.6" y="210" fill="#99d693">} tokens"</text>
+    <text x="551.4" y="210" fill="#c9d5e5">)</text>
+    <text x="21.0" y="255" fill="#63e0cd" font-weight="bold">TP0</text>
+    <text x="51.6" y="255" fill="#8bc9ff" font-weight="bold"> (Pdb) </text>
+    <text x="123.0" y="255" fill="#d6e1ef">p req</text>
+    <text x="21.0" y="283" fill="#d6e1ef">{'rid': 'demo', 'tokens': [19, 27]}</text>
+    <text x="21.0" y="311" fill="#63e0cd" font-weight="bold">TP0</text>
+    <text x="51.6" y="311" fill="#8bc9ff" font-weight="bold"> (Pdb) </text>
+    <text x="123.0" y="311" fill="#d6e1ef">p new_accept_len</text>
+    <text x="21.0" y="339" fill="#d6e1ef">2</text>
+    <text x="21.0" y="367" fill="#63e0cd" font-weight="bold">TP0</text>
+    <text x="51.6" y="367" fill="#8bc9ff" font-weight="bold"> (Pdb) </text>
+  </g>
+  <rect x="123" y="352" width="9" height="18" rx="1" fill="#65e0cd"/>
+</svg>

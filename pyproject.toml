@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77.0.3", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sgl-remote-pdb"
+version = "0.1.0"
+description = "One-shot SGLang decode breakpoints with a tmux console and tab completion"
+readme = "README.md"
+license-files = ["LICENSE*"]
+requires-python = ">=3.10,<3.13"
+dependencies = [
+    "prompt-toolkit>=3.0.52,<3.1",
+    "Pygments>=2.17,<3",
+]
+
+[project.scripts]
+sgl-pdb = "sgl_remote_pdb.cli:main"
+
+[project.urls]
+Repository = "https://github.com/GodHu777777/sgl-remote-pdb"
+
+[tool.setuptools]
+packages = ["sgl_remote_pdb"]
